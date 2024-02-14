@@ -30,8 +30,7 @@
 
 - Once the program is loaded into the ESP device, the engines to be calibrated will start to run for 120 seconds.
 
-![video](https://drive.google.com/file/d/1NtgTTZdKCMJut7TuxgLMfHc_PN1Ok_P8/view?usp=sharing)
-
+video: [![calibrating](https://ssl.gstatic.com/images/branding/product/2x/drive_2020q4_48dp.png)](https://drive.google.com/file/d/1NtgTTZdKCMJut7TuxgLMfHc_PN1Ok_P8/view?usp=sharing "Google Drive")
 
 - Write the obtained ml or half of the weight value on the precision scale (for ml/min value) to the "pump_calib_gain" value section of the relevant engine in the yaml file.
 
