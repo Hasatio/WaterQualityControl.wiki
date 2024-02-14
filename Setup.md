@@ -18,7 +18,6 @@
 
 ![IMG20240214023028](https://github.com/Hasatio/WaterQualityControl/assets/17097350/003a1665-747c-420c-bc23-be47e64a0059)
 
-
 # 5. Calibration
 - Make liquid connections at the inlet of the engines and direct the hose end coming out of the pump to a graduated cylinder container or a container on a precision scale.
 
@@ -39,7 +38,7 @@ https://github.com/Hasatio/WaterQualityControl/assets/17097350/c1061d95-1cc8-459
 ![image](https://github.com/Hasatio/WaterQualityControl/assets/17097350/c112c1d4-5b52-4f5c-a760-e4df117f0140)
 
 - It is recommended to perform the calibration test twice to be sure.
-- By sending a "2" signal to "pump_mode" you can stop the motor calibration process to prevent a mishap or start over.
+- By sending a "2" signal to "pump_mode" you can stop the motor calibration process to prevent a mishap or start over. If you don't know how to do it, you can learn it [here](https://github.com/Hasatio/WaterQualityControl/wiki/User-Guide#2-usage).
 - If there is no liquid in the pump and hoses, run the calibration mode temporarily until liquid comes out of the engine outlet hose and then stop the engine. If a graduated cylinder container is used, empty it completely, or if a precision scale is used, tare it. By restarting the esp device, you can run the calibration to obtain more accurate data.
 
 In the picture below, there is a calibration test that was started when the hoses were empty, and although it should have been 184 grams as above, it turned out to be 171 grams. So the calibration test was faulty
