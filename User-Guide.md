@@ -27,3 +27,15 @@ The outputs of each driver operate sequentially and if there is an operation, th
 In other words, the 1st, 3rd and 5th out of 6 engine outputs have priority over the 2nd, 4th and 6th. Outputs 2 may work when 1st is not working, 4th when 3rd is not working, and 6th when 5th is not working. Making the engine connections by paying attention to this rule will make things easier.
 
 # 2. Usage
+
+## Homeassistant
+
+By following the ESPHome path in Settings-Devices and services-Integrations on the home assistant, you can access the added device and check what is written in the yaml file.
+
+![image](https://github.com/Hasatio/WaterQualityControl/assets/17097350/4b45b50c-bc17-4964-8725-86b8b8d9674c)
+
+## Web Server
+
+"Local address of the device on the modem: port" (standard port setting is 80, but if changed, the port number written in the web server section of the yaml) or by adding ".local" to the device name and opening the connection through the browser, accessing the added device and checking what is written in the yaml file. can be provided.
+
+![image](https://github.com/Hasatio/WaterQualityControl/assets/17097350/984e2cfe-4118-4ab5-b3e4-c223bcce09d1)
