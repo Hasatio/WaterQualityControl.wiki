@@ -30,7 +30,7 @@
 
 - Once the program is loaded into the ESP device, the engines to be calibrated will start to run for 120 seconds.
 
-video: [![calibrating](https://ssl.gstatic.com/images/branding/product/2x/drive_2020q4_48dp.png)](https://drive.google.com/file/d/1NtgTTZdKCMJut7TuxgLMfHc_PN1Ok_P8/view?usp=sharing "Google Drive")
+https://github.com/Hasatio/WaterQualityControl/assets/17097350/c1061d95-1cc8-4591-95a4-ab3a10f1f0ab
 
 - Write the obtained ml or half of the weight value on the precision scale (for ml/min value) to the "pump_calib_gain" value section of the relevant engine in the yaml file.
 
