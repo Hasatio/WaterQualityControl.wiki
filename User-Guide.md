@@ -28,19 +28,19 @@ In other words, the 1st, 3rd and 5th out of 6 engine outputs have priority over 
 
 # 2. Usage
 
-## Homeassistant
+## 1. Homeassistant
 
 By following the ESPHome path in Settings-Devices and services-Integrations on the home assistant, you can access the added device and check what is written in the yaml file.
 
 ![image](https://github.com/Hasatio/WaterQualityControl/assets/17097350/4b45b50c-bc17-4964-8725-86b8b8d9674c)
 
-## Web Server
+## 2. Web Server
 
 "Local address:port" (standard port setting is 80, but if changed, the port number written in the web server section of the yaml) or by adding ".local" to the device name and opening the connection through the browser, accessing the added device and checking what is written in the yaml file. can be provided.
 
 ![image](https://github.com/Hasatio/WaterQualityControl/assets/17097350/984e2cfe-4118-4ab5-b3e4-c223bcce09d1)
 
-### Information
+## Information
 
 - Digital_Out: Sets digital outputs 0-1. If it is 1, the output is 5v. If it is 0, the output is gnd.
 
