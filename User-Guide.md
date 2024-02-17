@@ -36,6 +36,30 @@ By following the ESPHome path in Settings-Devices and services-Integrations on t
 
 ## Web Server
 
-"Local address of the device on the modem: port" (standard port setting is 80, but if changed, the port number written in the web server section of the yaml) or by adding ".local" to the device name and opening the connection through the browser, accessing the added device and checking what is written in the yaml file. can be provided.
+"Local address:port" (standard port setting is 80, but if changed, the port number written in the web server section of the yaml) or by adding ".local" to the device name and opening the connection through the browser, accessing the added device and checking what is written in the yaml file. can be provided.
 
 ![image](https://github.com/Hasatio/WaterQualityControl/assets/17097350/984e2cfe-4118-4ab5-b3e4-c223bcce09d1)
+
+### Information
+
+- Digital_Out: Sets digital outputs 0-1. If it is 1, the output is 5v. If it is 0, the output is gnd.
+
+- Pump_Calib_Gain: Pump specification in ml/min. If it is unknown, 0 can be written and the [calibration](https://github.com/Hasatio/WaterQualityControl/wiki/Setup#5-calibration) process can be started.
+
+- Pump_Type: If it is 0, the pump is not connected. If it is 1, the pump is connected in dosage mode. If it is 2, the pump is connected in circulation mode.
+
+- Pump_Mode: Sets the pump mode. If mode is 0, pump operation is not affected. At 1, the pump starts to work until the quantity is finished and the pump stops after the quantity is completed. In mode 2, the pump stops immediately and if the mode is 1 again, it continues where it left off until the amount is exhausted.
+
+- Pump_Status: If it is 0, the engine is stopand the pump has never been activate. If it is 1, the pump is working. If it is 2, the pump has completed the set amount and the pump is stopped. If it is 3, the engine is interrupt.
+
+- Pump_Dose: Sets the dose amount. If the pump mode is 0 and the pump is not active, the amount takes an integer value.
+
+- Pump_Circulation: Sets the circulation amount. If the pump mode is 0 and the pump is not active, the amount takes an integer value.
+
+- Pump_Total: It shows the total amount of pump operation. The float part shows the amount in milliliters, and the integer part shows the amount in liters.
+
+- Pump_Reset: Resets the pump total.
+
+- Servo_Mode: Sets the servo mode. If it is 1, the servo works, if it is 0, it stops.
+
+- Servo_Position: Sets the servo position. It adjusts the PWM in duty amount according to the percentage value it receives.
