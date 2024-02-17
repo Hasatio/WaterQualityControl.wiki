@@ -19,7 +19,7 @@
 ![IMG20240214023028](https://github.com/Hasatio/WaterQualityControl/assets/17097350/003a1665-747c-420c-bc23-be47e64a0059)
 
 # 5. Calibration
-- Make liquid connections at the inlet of the engines and direct the hose end coming out of the pump to a graduated cylinder container or a container on a precision scale.
+- Make liquid connections at the inlet of the engines and direct the hose end coming out of the pump to a graduated cylinder container or a container on a precision scale. It is recommended to do it for one engine at a time.
 
 ![IMG20240214024452](https://github.com/Hasatio/WaterQualityControl/assets/17097350/9e1fd7a8-574b-4182-a859-bf7bfd79e547)
 
